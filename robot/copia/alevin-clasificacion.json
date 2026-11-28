@@ -2,12 +2,12 @@
  {
   "equipo": "Real Betis Academy \"Fornals\"",
   "pos": 1,
-  "pts": 18,
-  "pj": 6,
-  "pg": 6,
+  "pts": 21,
+  "pj": 7,
+  "pg": 7,
   "pe": 0,
   "pp": 0,
-  "dif": 30
+  "dif": 35
  },
  {
   "equipo": "CD Tor del Rey de Pilas \"B\"",
@@ -40,8 +40,18 @@
   "dif": 19
  },
  {
-  "equipo": "EF Rio Grande",
+  "equipo": "CDM Gerena",
   "pos": 5,
+  "pts": 15,
+  "pj": 6,
+  "pg": 5,
+  "pe": 0,
+  "pp": 1,
+  "dif": 10
+ },
+ {
+  "equipo": "EF Rio Grande",
+  "pos": 6,
   "pts": 12,
   "pj": 5,
   "pg": 4,
@@ -51,23 +61,13 @@
  },
  {
   "equipo": "CD Casado Sport",
-  "pos": 6,
-  "pts": 12,
-  "pj": 5,
-  "pg": 4,
-  "pe": 0,
-  "pp": 1,
-  "dif": 7
- },
- {
-  "equipo": "CDM Gerena",
   "pos": 7,
   "pts": 12,
   "pj": 5,
   "pg": 4,
   "pe": 0,
   "pp": 1,
-  "dif": 6
+  "dif": 7
  },
  {
   "equipo": "Villanueva Deportiva",
@@ -102,26 +102,36 @@
  {
   "equipo": "Espartinas CF",
   "pos": 11,
-  "pts": 7,
-  "pj": 6,
+  "pts": 8,
+  "pj": 7,
   "pg": 2,
-  "pe": 1,
+  "pe": 2,
   "pp": 3,
   "dif": -12
  },
  {
   "equipo": "SD CEU Andalucía",
   "pos": 12,
-  "pts": 6,
-  "pj": 6,
+  "pts": 7,
+  "pj": 7,
   "pg": 2,
-  "pe": 0,
+  "pe": 1,
   "pp": 4,
   "dif": -8
  },
  {
-  "equipo": "CD Almensilla",
+  "equipo": "Atco. Olivarense",
   "pos": 13,
+  "pts": 7,
+  "pj": 7,
+  "pg": 2,
+  "pe": 1,
+  "pp": 4,
+  "dif": -9
+ },
+ {
+  "equipo": "CD Almensilla",
+  "pos": 14,
   "pts": 6,
   "pj": 6,
   "pg": 2,
@@ -131,43 +141,33 @@
  },
  {
   "equipo": "UD Loreto",
-  "pos": 14,
-  "pts": 6,
-  "pj": 6,
-  "pg": 2,
-  "pe": 0,
-  "pp": 4,
-  "dif": -13
- },
- {
-  "equipo": "Umbrete CF",
   "pos": 15,
   "pts": 6,
-  "pj": 6,
+  "pj": 7,
   "pg": 2,
   "pe": 0,
-  "pp": 4,
+  "pp": 5,
   "dif": -14
  },
  {
-  "equipo": "Palomares CF",
+  "equipo": "Umbrete CF",
   "pos": 16,
-  "pts": 4,
-  "pj": 6,
-  "pg": 1,
-  "pe": 1,
-  "pp": 4,
-  "dif": -7
+  "pts": 6,
+  "pj": 7,
+  "pg": 2,
+  "pe": 0,
+  "pp": 5,
+  "dif": -19
  },
  {
-  "equipo": "Atco. Olivarense",
+  "equipo": "Palomares CF",
   "pos": 17,
   "pts": 4,
   "pj": 6,
   "pg": 1,
   "pe": 1,
   "pp": 4,
-  "dif": -10
+  "dif": -7
  },
  {
   "equipo": "Benacazón CF",
@@ -183,11 +183,11 @@
   "equipo": "CD Tor del Rey de Pilas \"A\"",
   "pos": 19,
   "pts": 3,
-  "pj": 6,
+  "pj": 7,
   "pg": 1,
   "pe": 0,
-  "pp": 5,
-  "dif": -16
+  "pp": 6,
+  "dif": -20
  },
  {
   "equipo": "EF Ayto. Gines",

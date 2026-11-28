@@ -1,23 +1,23 @@
 [
  {
-  "equipo": "CD Tor del Rey de Pilas",
+  "equipo": "CA Aznalcázar",
   "pos": 1,
-  "pts": 18,
-  "pj": 6,
-  "pg": 6,
+  "pts": 21,
+  "pj": 7,
+  "pg": 7,
   "pe": 0,
   "pp": 0,
-  "dif": 26
+  "dif": 25
  },
  {
-  "equipo": "CA Aznalcázar",
+  "equipo": "CD Tor del Rey de Pilas",
   "pos": 2,
   "pts": 18,
-  "pj": 6,
+  "pj": 7,
   "pg": 6,
   "pe": 0,
-  "pp": 0,
-  "dif": 23
+  "pp": 1,
+  "dif": 24
  },
  {
   "equipo": "EMD Burguillos",
@@ -60,28 +60,38 @@
   "dif": 9
  },
  {
-  "equipo": "Real Betis Academy \"Ceballos\"",
+  "equipo": "Espartinas CF",
   "pos": 7,
+  "pts": 10,
+  "pj": 7,
+  "pg": 3,
+  "pe": 1,
+  "pp": 3,
+  "dif": 1
+ },
+ {
+  "equipo": "Real Betis Academy \"Ceballos\"",
+  "pos": 8,
+  "pts": 9,
+  "pj": 7,
+  "pg": 3,
+  "pe": 0,
+  "pp": 4,
+  "dif": -2
+ },
+ {
+  "equipo": "EEMM Villamanrique",
+  "pos": 9,
   "pts": 9,
   "pj": 6,
   "pg": 3,
   "pe": 0,
   "pp": 3,
-  "dif": 0
- },
- {
-  "equipo": "Espartinas CF",
-  "pos": 8,
-  "pts": 7,
-  "pj": 6,
-  "pg": 2,
-  "pe": 1,
-  "pp": 3,
-  "dif": -1
+  "dif": -5
  },
  {
   "equipo": "Real Betis Academy \"Bernal\"",
-  "pos": 9,
+  "pos": 10,
   "pts": 6,
   "pj": 6,
   "pg": 2,
@@ -91,22 +101,12 @@
  },
  {
   "equipo": "Camino Viejo CF",
-  "pos": 10,
+  "pos": 11,
   "pts": 6,
   "pj": 6,
   "pg": 2,
   "pe": 0,
   "pp": 4,
-  "dif": -6
- },
- {
-  "equipo": "EEMM Villamanrique",
-  "pos": 11,
-  "pts": 6,
-  "pj": 5,
-  "pg": 2,
-  "pe": 0,
-  "pp": 3,
   "dif": -6
  },
  {
@@ -123,11 +123,11 @@
   "equipo": "CD Isidro Reguera",
   "pos": 13,
   "pts": 0,
-  "pj": 6,
+  "pj": 7,
   "pg": 0,
   "pe": 0,
-  "pp": 6,
-  "dif": -28
+  "pp": 7,
+  "dif": -29
  },
  {
   "equipo": "EDM Bormujos",

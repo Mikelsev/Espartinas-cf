@@ -58,8 +58,10 @@
   "jornada": 7,
   "local": false,
   "rival": "SD CEU Andalucía",
-  "hora": "18:45",
+  "gf": 0,
+  "gc": 0,
   "fecha": "2026-11-27",
+  "estado": "Finalizado",
   "campo": "Instalaciones deportivas CEU SAN PABLO"
  },
  {
