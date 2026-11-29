@@ -30,34 +30,34 @@
   "dif": 18
  },
  {
-  "equipo": "CF Comarca los Alcores \"A\"",
-  "pos": 4,
-  "pts": 13,
-  "pj": 6,
-  "pg": 4,
-  "pe": 1,
-  "pp": 1,
-  "dif": 9
- },
- {
   "equipo": "AD Los Mares",
-  "pos": 5,
-  "pts": 12,
-  "pj": 6,
-  "pg": 4,
+  "pos": 4,
+  "pts": 15,
+  "pj": 7,
+  "pg": 5,
   "pe": 0,
   "pp": 2,
-  "dif": 15
+  "dif": 16
  },
  {
   "equipo": "La Moneda CF \"Compromiso\"",
-  "pos": 6,
-  "pts": 12,
-  "pj": 6,
-  "pg": 4,
+  "pos": 5,
+  "pts": 15,
+  "pj": 7,
+  "pg": 5,
   "pe": 0,
   "pp": 2,
-  "dif": 9
+  "dif": 14
+ },
+ {
+  "equipo": "CF Comarca los Alcores \"A\"",
+  "pos": 6,
+  "pts": 13,
+  "pj": 7,
+  "pg": 4,
+  "pe": 1,
+  "pp": 2,
+  "dif": 8
  },
  {
   "equipo": "Espartinas CF",
@@ -70,8 +70,18 @@
   "dif": 1
  },
  {
-  "equipo": "Real Betis Academy \"Ceballos\"",
+  "equipo": "Real Betis Academy \"Bernal\"",
   "pos": 8,
+  "pts": 9,
+  "pj": 7,
+  "pg": 3,
+  "pe": 0,
+  "pp": 4,
+  "dif": 1
+ },
+ {
+  "equipo": "Real Betis Academy \"Ceballos\"",
+  "pos": 9,
   "pts": 9,
   "pj": 7,
   "pg": 3,
@@ -81,7 +91,7 @@
  },
  {
   "equipo": "EEMM Villamanrique",
-  "pos": 9,
+  "pos": 10,
   "pts": 9,
   "pj": 6,
   "pg": 3,
@@ -90,34 +100,24 @@
   "dif": -5
  },
  {
-  "equipo": "Real Betis Academy \"Bernal\"",
-  "pos": 10,
-  "pts": 6,
-  "pj": 6,
-  "pg": 2,
-  "pe": 0,
-  "pp": 4,
-  "dif": -4
- },
- {
   "equipo": "Camino Viejo CF",
   "pos": 11,
   "pts": 6,
-  "pj": 6,
+  "pj": 7,
   "pg": 2,
   "pe": 0,
-  "pp": 4,
-  "dif": -6
+  "pp": 5,
+  "dif": -11
  },
  {
   "equipo": "CF Comarca los Alcores \"B\"",
   "pos": 12,
   "pts": 3,
-  "pj": 6,
+  "pj": 7,
   "pg": 1,
   "pe": 0,
-  "pp": 5,
-  "dif": -21
+  "pp": 6,
+  "dif": -26
  },
  {
   "equipo": "CD Isidro Reguera",
