@@ -60,24 +60,24 @@
   "dif": 10
  },
  {
-  "equipo": "EF Rio Grande",
+  "equipo": "Villanueva Deportiva",
   "pos": 7,
+  "pts": 14,
+  "pj": 7,
+  "pg": 4,
+  "pe": 2,
+  "pp": 1,
+  "dif": 9
+ },
+ {
+  "equipo": "EF Rio Grande",
+  "pos": 8,
   "pts": 12,
   "pj": 6,
   "pg": 4,
   "pe": 0,
   "pp": 2,
   "dif": 6
- },
- {
-  "equipo": "Villanueva Deportiva",
-  "pos": 8,
-  "pts": 11,
-  "pj": 6,
-  "pg": 3,
-  "pe": 2,
-  "pp": 1,
-  "dif": 4
  },
  {
   "equipo": "CD Atco. San Juan",
@@ -203,10 +203,10 @@
   "equipo": "CD Ricosport",
   "pos": 21,
   "pts": 0,
-  "pj": 5,
+  "pj": 6,
   "pg": 0,
   "pe": 0,
-  "pp": 5,
-  "dif": -20
+  "pp": 6,
+  "dif": -25
  }
 ]
