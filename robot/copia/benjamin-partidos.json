@@ -69,7 +69,9 @@
   "jornada": 8,
   "local": false,
   "rival": "CD Isidro Reguera",
-  "fecha": "2026-12-11"
+  "hora": "11:00",
+  "fecha": "2026-12-12",
+  "campo": "Pabellón municipal pepe flores"
  },
  {
   "jornada": 9,
