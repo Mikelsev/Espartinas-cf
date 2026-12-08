@@ -149,16 +149,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -314,16 +314,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -479,16 +479,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -644,16 +644,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -809,16 +809,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -974,16 +974,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -1139,16 +1139,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -1232,6 +1232,20 @@
      ""
     ],
     [
+     "Sáb 12\n12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\"",
+     "",
+     "-",
+     "",
+     "CF Comarca los Alcores \"B\"",
+     "",
+     ""
+    ],
+    [
+     ""
+    ],
+    [
      "Sáb 12\n13:50",
      "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
      "Camino Viejo CF",
@@ -1239,20 +1253,6 @@
      "-",
      "",
      "EEMM Villamanrique",
-     "",
-     ""
-    ],
-    [
-     ""
-    ],
-    [
-     "",
-     "",
-     "CF Comarca los Alcores \"A\"",
-     "",
-     "-",
-     "",
-     "CF Comarca los Alcores \"B\"",
      "",
      ""
     ],
@@ -1304,16 +1304,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -1469,16 +1469,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -1490,6 +1490,20 @@
    [
     [
      "Benjamines - Benjamín 1º Año - 1º Año Grupo Único -  Jornada: 10 (08/01/2027)"
+    ],
+    [
+     "Mar 22\n17:00",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF",
+     "",
+     "-",
+     "",
+     "EDM Bormujos",
+     "",
+     ""
+    ],
+    [
+     ""
     ],
     [
      "Mié 23\n18:00",
@@ -1563,20 +1577,6 @@
     ],
     [
      "",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF",
-     "",
-     "-",
-     "",
-     "EDM Bormujos",
-     "",
-     ""
-    ],
-    [
-     ""
-    ],
-    [
-     "",
      "",
      "Espartinas CF",
      "",
@@ -1634,16 +1634,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -1799,16 +1799,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -1964,16 +1964,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
@@ -2129,16 +2129,16 @@
     ],
     [
      "S-12",
-     "13:50",
-     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
-     "Camino Viejo CF - EEMM Villamanrique",
+     "12:50",
+     "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
+     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
      ""
     ],
     [
-     "",
-     "",
-     "",
-     "CF Comarca los Alcores \"A\" - CF Comarca los Alcores \"B\"",
+     "S-12",
+     "13:50",
+     "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
+     "Camino Viejo CF - EEMM Villamanrique",
      ""
     ]
    ]
