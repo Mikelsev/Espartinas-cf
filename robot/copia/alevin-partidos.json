@@ -68,8 +68,10 @@
   "jornada": 8,
   "local": true,
   "rival": "CD Almensilla",
-  "hora": "19:20",
-  "fecha": "2026-12-11"
+  "gf": 6,
+  "gc": 2,
+  "fecha": "2026-12-11",
+  "estado": "Finalizado"
  },
  {
   "jornada": 9,

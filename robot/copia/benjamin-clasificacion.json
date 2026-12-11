@@ -1,7 +1,17 @@
 [
  {
-  "equipo": "CA Aznalcázar",
+  "equipo": "CD Tor del Rey de Pilas",
   "pos": 1,
+  "pts": 21,
+  "pj": 8,
+  "pg": 7,
+  "pe": 0,
+  "pp": 1,
+  "dif": 27
+ },
+ {
+  "equipo": "CA Aznalcázar",
+  "pos": 2,
   "pts": 21,
   "pj": 7,
   "pg": 7,
@@ -10,27 +20,17 @@
   "dif": 25
  },
  {
-  "equipo": "CD Tor del Rey de Pilas",
-  "pos": 2,
+  "equipo": "AD Los Mares",
+  "pos": 3,
   "pts": 18,
-  "pj": 7,
+  "pj": 8,
   "pg": 6,
   "pe": 0,
-  "pp": 1,
-  "dif": 24
- },
- {
-  "equipo": "EMD Burguillos",
-  "pos": 3,
-  "pts": 15,
-  "pj": 6,
-  "pg": 5,
-  "pe": 0,
-  "pp": 1,
+  "pp": 2,
   "dif": 18
  },
  {
-  "equipo": "AD Los Mares",
+  "equipo": "EMD Burguillos",
   "pos": 4,
   "pts": 15,
   "pj": 7,
@@ -43,11 +43,11 @@
   "equipo": "La Moneda CF \"Compromiso\"",
   "pos": 5,
   "pts": 15,
-  "pj": 7,
+  "pj": 8,
   "pg": 5,
   "pe": 0,
-  "pp": 2,
-  "dif": 14
+  "pp": 3,
+  "dif": 11
  },
  {
   "equipo": "CF Comarca los Alcores \"A\"",
