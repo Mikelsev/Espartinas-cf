@@ -131,12 +131,16 @@ export function partidosDeTablas(tablas, equipos, club = /espartinas/i) {
       const hora = celdas.find(c => /^\d{1,2}:\d{2}$/.test(c)) || dia?.[2];
       if (hora) p.hora = hora.padStart(5, "0");
       p.fecha = fechaPartido(base, dia ? +dia[1] : null);
+      // Sin celda de día (p. ej. ya «Finalizado») la fecha es la de la jornada: aproximada
+      if (!dia) p.fechaAprox = true;
       const estado = celdas.find(c => ESTADOS.includes(norm(c)));
       if (estado) p.estado = estado;
       const campo = celdas.slice(0, iLocal).find(c => tieneLetras(c) && !ESTADOS.includes(norm(c)) && !DIA.test(c));
       if (campo) p.campo = campo;
       if (mapa) p.mapa = mapa;
-      porJornada.set(jornada, { ...porJornada.get(jornada), ...p });
+      const previo = porJornada.get(jornada), unido = { ...previo, ...p };
+      if (previo && !previo.fechaAprox && p.fechaAprox) { unido.fecha = previo.fecha; delete unido.fechaAprox; }
+      porJornada.set(jornada, unido);
     }
   }
   return [...porJornada.values()].sort((a, b) => a.jornada - b.jornada);
@@ -148,12 +152,15 @@ export function partidosDeTablas(tablas, equipos, club = /espartinas/i) {
 // - Nunca se tocan goles, citacion, equipacion, notas ni direccion.
 // - «mapa» es el enlace de Google Maps que publica la liga junto a la hora.
 // - El marcador solo se escribe cuando la web ya lo tiene; la hora y el campo solo si la web los trae.
+// - Si la web ya no muestra el día (partido terminado), se conserva la fecha exacta guardada.
 export function planPartidos(oficiales, existentes) {
   return oficiales.map(o => {
     const id = `liga-j${o.jornada}`;
     const previo = existentes.find(d => d.id === id) ||
       existentes.find(d => !String(d.id).startsWith("liga-") && String(d.jornada) === String(o.jornada));
     const campos = { jornada: String(o.jornada), fecha: o.fecha, rival: o.rival, local: o.local };
+    // Una fecha aproximada (la de la jornada) no pisa la exacta que ya teníamos de esa misma semana
+    if (o.fechaAprox && previo?.fecha && Math.abs(new Date(o.fecha) - new Date(previo.fecha)) <= 6 * 864e5) delete campos.fecha;
     if (o.hora) campos.hora = o.hora;
     if (o.campo) campos.campo = o.campo;
     if (o.mapa) campos.mapa = o.mapa;

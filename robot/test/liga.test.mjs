@@ -18,7 +18,7 @@ test("clasificación real del Benjamín: 14 equipos en orden oficial", () => {
 test("partidos reales del Benjamín: resultado de la jornada 2 y fecha y hora de la 3", () => {
   const partidos = partidosDeTablas(benjamin, interpretar(benjamin).map(f => f.equipo));
   assert.deepEqual(partidos, [
-    { jornada: 2, local: true, rival: "EEMM Villamanrique", gf: 3, gc: 4, fecha: "2026-10-23", estado: "Finalizado" },
+    { jornada: 2, local: true, rival: "EEMM Villamanrique", gf: 3, gc: 4, fecha: "2026-10-23", fechaAprox: true, estado: "Finalizado" },
     { jornada: 3, local: true, rival: 'CF Comarca los Alcores "A"', hora: "18:00", fecha: "2026-10-30" }
   ]);
 });
@@ -30,7 +30,7 @@ test("partido fuera: el marcador se da la vuelta y el campo se guarda", () => {
     ["Finalizado", "", "EDM Bormujos", "", "1 - 1", "", "CA Aznalcázar", "", ""]
   ]];
   assert.deepEqual(partidosDeTablas(tablas, ["AD Los Mares", "Espartinas CF", "EDM Bormujos", "CA Aznalcázar"]), [
-    { jornada: 5, local: false, rival: "AD Los Mares", gf: 5, gc: 2, fecha: "2026-11-13", estado: "Finalizado", campo: "Centro Deportivo Los Mares" }
+    { jornada: 5, local: false, rival: "AD Los Mares", gf: 5, gc: 2, fecha: "2026-11-13", fechaAprox: true, estado: "Finalizado", campo: "Centro Deportivo Los Mares" }
   ]);
 });
 
@@ -44,7 +44,7 @@ test("partido sin jugar (filas reales): «Vie 30\\n18:00» es día y hora, no el
   ]];
   assert.deepEqual(partidosDeTablas(tablas, ["Espartinas CF", 'CF Comarca los Alcores "A"', "EDM Bormujos"]), [
     { jornada: 3, local: true, rival: 'CF Comarca los Alcores "A"', hora: "18:00", fecha: "2026-10-30" },
-    { jornada: 4, local: false, rival: "EDM Bormujos", fecha: "2026-11-06" }
+    { jornada: 4, local: false, rival: "EDM Bormujos", fecha: "2026-11-06", fechaAprox: true }
   ]);
 });
 
@@ -110,4 +110,22 @@ test("gesliga: goleadores del COTI en la página de estadísticas", () => {
     { nombre: "JAVI CASTELLANOS", goles: 4 }, { nombre: "ANTONIO Gª ROBLEDO", goles: 2 },
     { nombre: "PEPE SHOLL", goles: 1 }, { nombre: "LUIS PUIG", goles: 1 }
   ]);
+});
+
+test("partido terminado: la fecha de la jornada no pisa el día exacto que ya teníamos (sábado 12)", () => {
+  const tablas = [[
+    ["Benjamines - Jornada: 8 (11/12/2026)"],
+    ["Finalizado", "", "CD Isidro Reguera", "", "0 - 5", "", "Espartinas CF", "", ""]
+  ]];
+  const [p] = partidosDeTablas(tablas, ["CD Isidro Reguera", "Espartinas CF"]);
+  assert.equal(p.fecha, "2026-12-11"); assert.equal(p.fechaAprox, true);
+  const [plan] = planPartidos([p], [{ id: "liga-j8", jornada: "8", fecha: "2026-12-12", hora: "11:00" }]);
+  assert.equal("fecha" in plan.campos, false);
+  assert.deepEqual([plan.campos.gf, plan.campos.gc], [5, 0]);
+  // Si la jornada se aplaza más de una semana, sí se cambia
+  const [lejos] = planPartidos([{ ...p, fecha: "2027-01-15" }], [{ id: "liga-j8", fecha: "2026-12-12" }]);
+  assert.equal(lejos.campos.fecha, "2027-01-15");
+  // Si la misma página trae antes el día exacto («Sáb 12 11:00»), se queda ese
+  const mezcla = partidosDeTablas([[["Jornada: 8 (11/12/2026)"], ["Sáb 12\n11:00", "", "CD Isidro Reguera", "", "-", "", "Espartinas CF", "", ""]], ...tablas], ["CD Isidro Reguera", "Espartinas CF"]);
+  assert.equal(mezcla[0].fecha, "2026-12-12"); assert.equal(mezcla[0].fechaAprox, undefined);
 });
