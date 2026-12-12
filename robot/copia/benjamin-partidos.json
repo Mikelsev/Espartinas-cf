@@ -6,6 +6,7 @@
   "gf": 2,
   "gc": 7,
   "fecha": "2026-10-16",
+  "fechaAprox": true,
   "estado": "Finalizado",
   "campo": "La Moneda CF (Fútbol 7)"
  },
@@ -16,6 +17,7 @@
   "gf": 3,
   "gc": 4,
   "fecha": "2026-10-23",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -25,6 +27,7 @@
   "gf": 4,
   "gc": 4,
   "fecha": "2026-10-30",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -34,6 +37,7 @@
   "gf": 6,
   "gc": 1,
   "fecha": "2026-11-06",
+  "fechaAprox": true,
   "estado": "Finalizado",
   "campo": "Estadio Municipal José Acevedo \"Pepito\""
  },
@@ -44,6 +48,7 @@
   "gf": 4,
   "gc": 2,
   "fecha": "2026-11-13",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -53,6 +58,7 @@
   "gf": 6,
   "gc": 8,
   "fecha": "2026-11-20",
+  "fechaAprox": true,
   "estado": "Finalizado",
   "campo": "Campo de Fútbol Municipal Fco. Lozano - c/ Cañada Real, S/N"
  },
@@ -63,6 +69,7 @@
   "gf": 4,
   "gc": 2,
   "fecha": "2026-11-27",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -72,6 +79,7 @@
   "gf": 5,
   "gc": 0,
   "fecha": "2026-12-11",
+  "fechaAprox": true,
   "estado": "Finalizado",
   "campo": "Pabellón municipal pepe flores"
  },
@@ -86,24 +94,28 @@
   "jornada": 10,
   "local": true,
   "rival": "CD Tor del Rey de Pilas",
-  "fecha": "2027-01-08"
+  "fecha": "2027-01-08",
+  "fechaAprox": true
  },
  {
   "jornada": 11,
   "local": false,
   "rival": "Real Betis Academy \"Bernal\"",
-  "fecha": "2027-01-15"
+  "fecha": "2027-01-15",
+  "fechaAprox": true
  },
  {
   "jornada": 12,
   "local": true,
   "rival": "CF Comarca los Alcores \"B\"",
-  "fecha": "2027-01-29"
+  "fecha": "2027-01-29",
+  "fechaAprox": true
  },
  {
   "jornada": 13,
   "local": false,
   "rival": "CA Aznalcázar",
-  "fecha": "2027-02-12"
+  "fecha": "2027-02-12",
+  "fechaAprox": true
  }
 ]

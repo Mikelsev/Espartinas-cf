@@ -6,6 +6,7 @@
   "gf": 1,
   "gc": 6,
   "fecha": "2026-10-16",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -15,6 +16,7 @@
   "gf": 4,
   "gc": 2,
   "fecha": "2026-10-23",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -24,6 +26,7 @@
   "gf": 1,
   "gc": 6,
   "fecha": "2026-10-30",
+  "fechaAprox": true,
   "estado": "Finalizado",
   "campo": "Pabellón municipal pepe flores"
  },
@@ -34,6 +37,7 @@
   "gf": 1,
   "gc": 6,
   "fecha": "2026-11-06",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -43,6 +47,7 @@
   "gf": 3,
   "gc": 2,
   "fecha": "2026-11-13",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -52,6 +57,7 @@
   "gf": 2,
   "gc": 2,
   "fecha": "2026-11-20",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
@@ -61,6 +67,7 @@
   "gf": 0,
   "gc": 0,
   "fecha": "2026-11-27",
+  "fechaAprox": true,
   "estado": "Finalizado",
   "campo": "Instalaciones deportivas CEU SAN PABLO"
  },
@@ -71,78 +78,91 @@
   "gf": 6,
   "gc": 2,
   "fecha": "2026-12-11",
+  "fechaAprox": true,
   "estado": "Finalizado"
  },
  {
   "jornada": 9,
   "local": false,
   "rival": "UD Loreto",
-  "fecha": "2026-12-18"
+  "fecha": "2026-12-18",
+  "fechaAprox": true
  },
  {
   "jornada": 10,
   "local": true,
   "rival": "Umbrete CF",
-  "fecha": "2027-01-08"
+  "fecha": "2027-01-08",
+  "fechaAprox": true
  },
  {
   "jornada": 11,
   "local": false,
   "rival": "CD Atco. San Juan",
-  "fecha": "2027-01-15"
+  "fecha": "2027-01-15",
+  "fechaAprox": true
  },
  {
   "jornada": 13,
   "local": false,
   "rival": "EF Rio Grande",
-  "fecha": "2027-02-12"
+  "fecha": "2027-02-12",
+  "fechaAprox": true
  },
  {
   "jornada": 14,
   "local": true,
   "rival": "Benacazón CF",
-  "fecha": "2027-03-05"
+  "fecha": "2027-03-05",
+  "fechaAprox": true
  },
  {
   "jornada": 15,
   "local": false,
   "rival": "CD Ricosport",
-  "fecha": "2027-03-12"
+  "fecha": "2027-03-12",
+  "fechaAprox": true
  },
  {
   "jornada": 16,
   "local": true,
   "rival": "CD Tor del Rey de Pilas \"A\"",
-  "fecha": "2027-03-19"
+  "fecha": "2027-03-19",
+  "fechaAprox": true
  },
  {
   "jornada": 17,
   "local": false,
   "rival": "EDM Bormujos \"A\"",
-  "fecha": "2027-04-02"
+  "fecha": "2027-04-02",
+  "fechaAprox": true
  },
  {
   "jornada": 18,
   "local": true,
   "rival": "Camino Viejo CF",
-  "fecha": "2027-04-09"
+  "fecha": "2027-04-09",
+  "fechaAprox": true
  },
  {
   "jornada": 19,
   "local": false,
   "rival": "CDM Gerena",
-  "fecha": "2027-04-23"
+  "fecha": "2027-04-23",
+  "fechaAprox": true
  },
  {
   "jornada": 20,
   "local": true,
   "rival": "Villanueva Deportiva",
-  "fecha": "2027-04-30"
+  "fecha": "2027-04-30",
+  "fechaAprox": true
  },
  {
   "jornada": 21,
   "local": false,
   "rival": "CD Casado Sport",
-  "fecha": "2027-05-07"
+  "fecha": "2027-05-07",
+  "fechaAprox": true
  }
 ]
