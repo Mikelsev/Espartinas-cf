@@ -69,14 +69,17 @@
   "jornada": 8,
   "local": false,
   "rival": "CD Isidro Reguera",
-  "hora": "11:00",
-  "fecha": "2026-12-12",
+  "gf": 5,
+  "gc": 0,
+  "fecha": "2026-12-11",
+  "estado": "Finalizado",
   "campo": "Pabellón municipal pepe flores"
  },
  {
   "jornada": 9,
   "local": true,
   "rival": "Camino Viejo CF",
+  "hora": "18:05",
   "fecha": "2026-12-18"
  },
  {

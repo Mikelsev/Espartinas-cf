@@ -1,23 +1,23 @@
 [
  {
-  "equipo": "CD Tor del Rey de Pilas",
+  "equipo": "CA Aznalcázar",
   "pos": 1,
+  "pts": 24,
+  "pj": 8,
+  "pg": 8,
+  "pe": 0,
+  "pp": 0,
+  "dif": 30
+ },
+ {
+  "equipo": "CD Tor del Rey de Pilas",
+  "pos": 2,
   "pts": 21,
   "pj": 8,
   "pg": 7,
   "pe": 0,
   "pp": 1,
   "dif": 27
- },
- {
-  "equipo": "CA Aznalcázar",
-  "pos": 2,
-  "pts": 21,
-  "pj": 7,
-  "pg": 7,
-  "pe": 0,
-  "pp": 0,
-  "dif": 25
  },
  {
   "equipo": "AD Los Mares",
@@ -30,8 +30,18 @@
   "dif": 18
  },
  {
-  "equipo": "EMD Burguillos",
+  "equipo": "CF Comarca los Alcores \"A\"",
   "pos": 4,
+  "pts": 16,
+  "pj": 8,
+  "pg": 5,
+  "pe": 1,
+  "pp": 2,
+  "dif": 13
+ },
+ {
+  "equipo": "EMD Burguillos",
+  "pos": 5,
   "pts": 15,
   "pj": 7,
   "pg": 5,
@@ -41,7 +51,7 @@
  },
  {
   "equipo": "La Moneda CF \"Compromiso\"",
-  "pos": 5,
+  "pos": 6,
   "pts": 15,
   "pj": 8,
   "pg": 5,
@@ -50,93 +60,83 @@
   "dif": 11
  },
  {
-  "equipo": "CF Comarca los Alcores \"A\"",
-  "pos": 6,
-  "pts": 13,
-  "pj": 7,
-  "pg": 4,
-  "pe": 1,
-  "pp": 2,
-  "dif": 8
- },
- {
   "equipo": "Espartinas CF",
   "pos": 7,
-  "pts": 10,
-  "pj": 7,
-  "pg": 3,
+  "pts": 13,
+  "pj": 8,
+  "pg": 4,
   "pe": 1,
   "pp": 3,
-  "dif": 1
- },
- {
-  "equipo": "Real Betis Academy \"Bernal\"",
-  "pos": 8,
-  "pts": 9,
-  "pj": 7,
-  "pg": 3,
-  "pe": 0,
-  "pp": 4,
-  "dif": 1
+  "dif": 6
  },
  {
   "equipo": "Real Betis Academy \"Ceballos\"",
-  "pos": 9,
-  "pts": 9,
-  "pj": 7,
-  "pg": 3,
+  "pos": 8,
+  "pts": 12,
+  "pj": 8,
+  "pg": 4,
   "pe": 0,
   "pp": 4,
-  "dif": -2
+  "dif": 3
  },
  {
   "equipo": "EEMM Villamanrique",
-  "pos": 10,
-  "pts": 9,
-  "pj": 6,
-  "pg": 3,
+  "pos": 9,
+  "pts": 12,
+  "pj": 7,
+  "pg": 4,
   "pe": 0,
   "pp": 3,
-  "dif": -5
+  "dif": 0
+ },
+ {
+  "equipo": "Real Betis Academy \"Bernal\"",
+  "pos": 10,
+  "pts": 9,
+  "pj": 8,
+  "pg": 3,
+  "pe": 0,
+  "pp": 5,
+  "dif": -4
  },
  {
   "equipo": "Camino Viejo CF",
   "pos": 11,
   "pts": 6,
-  "pj": 7,
+  "pj": 8,
   "pg": 2,
   "pe": 0,
-  "pp": 5,
-  "dif": -11
+  "pp": 6,
+  "dif": -16
  },
  {
   "equipo": "CF Comarca los Alcores \"B\"",
   "pos": 12,
   "pts": 3,
-  "pj": 7,
+  "pj": 8,
   "pg": 1,
   "pe": 0,
-  "pp": 6,
-  "dif": -26
+  "pp": 7,
+  "dif": -31
  },
  {
   "equipo": "CD Isidro Reguera",
   "pos": 13,
   "pts": 0,
-  "pj": 7,
+  "pj": 8,
   "pg": 0,
   "pe": 0,
-  "pp": 7,
-  "dif": -29
+  "pp": 8,
+  "dif": -34
  },
  {
   "equipo": "EDM Bormujos",
   "pos": 14,
   "pts": 0,
-  "pj": 7,
+  "pj": 8,
   "pg": 0,
   "pe": 0,
-  "pp": 7,
-  "dif": -34
+  "pp": 8,
+  "dif": -39
  }
 ]

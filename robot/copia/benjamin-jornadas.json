@@ -113,6 +113,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -152,13 +159,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -278,6 +278,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -317,13 +324,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -443,6 +443,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -482,13 +489,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -608,6 +608,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -647,13 +654,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -773,6 +773,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -812,13 +819,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -938,6 +938,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -977,13 +984,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -1103,6 +1103,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -1142,13 +1149,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -1190,11 +1190,11 @@
      ""
     ],
     [
-     "Sáb 12\n10:00",
+     "Finalizado",
      "CD Rafael Gordillo Zona B Campo B4.1",
      "Real Betis Academy \"Ceballos\"",
      "",
-     "-",
+     "9 - 4",
      "",
      "EDM Bormujos",
      "",
@@ -1204,11 +1204,11 @@
      ""
     ],
     [
-     "Sáb 12\n10:30",
+     "Finalizado",
      "",
      "CA Aznalcázar",
      "",
-     "-",
+     "5 - 0",
      "",
      "Real Betis Academy \"Bernal\"",
      "",
@@ -1218,11 +1218,11 @@
      ""
     ],
     [
-     "Sáb 12\n11:00",
+     "Finalizado",
      "Pabellón municipal pepe flores",
      "CD Isidro Reguera",
      "",
-     "-",
+     "0 - 5",
      "",
      "Espartinas CF",
      "",
@@ -1232,11 +1232,11 @@
      ""
     ],
     [
-     "Sáb 12\n12:50",
+     "Finalizado",
      "Campo de futbol Huerto Queri, C/ Alcalde Jose Roldan Vergara 11",
      "CF Comarca los Alcores \"A\"",
      "",
-     "-",
+     "5 - 0",
      "",
      "CF Comarca los Alcores \"B\"",
      "",
@@ -1246,11 +1246,11 @@
      ""
     ],
     [
-     "Sáb 12\n13:50",
+     "Finalizado",
      "Polideportivo Municipal José Moreno “Pepillo”, Tomares",
      "Camino Viejo CF",
      "",
-     "-",
+     "2 - 7",
      "",
      "EEMM Villamanrique",
      "",
@@ -1266,6 +1266,13 @@
     ],
     [
      "Jornada 9 (18/12/2026)"
+    ],
+    [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
     ],
     [
      "",
@@ -1308,13 +1315,6 @@
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
      ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
-     ""
     ]
    ]
   ]
@@ -1325,6 +1325,20 @@
    [
     [
      "Benjamines - Benjamín 1º Año - 1º Año Grupo Único -  Jornada: 9 (18/12/2026)"
+    ],
+    [
+     "Vie 18\n18:05",
+     "",
+     "Espartinas CF",
+     "",
+     "-",
+     "",
+     "Camino Viejo CF",
+     "",
+     ""
+    ],
+    [
+     ""
     ],
     [
      "",
@@ -1409,20 +1423,6 @@
     ],
     [
      ""
-    ],
-    [
-     "",
-     "",
-     "Espartinas CF",
-     "",
-     "-",
-     "",
-     "Camino Viejo CF",
-     "",
-     ""
-    ],
-    [
-     ""
     ]
    ],
    [
@@ -1431,6 +1431,13 @@
     ],
     [
      "Jornada 9 (18/12/2026)"
+    ],
+    [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
     ],
     [
      "",
@@ -1472,13 +1479,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -1598,6 +1598,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -1637,13 +1644,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -1763,6 +1763,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -1802,13 +1809,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -1928,6 +1928,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -1967,13 +1974,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]
@@ -2093,6 +2093,13 @@
      "Jornada 9 (18/12/2026)"
     ],
     [
+     "V-18",
+     "18:05",
+     "",
+     "Espartinas CF - Camino Viejo CF",
+     ""
+    ],
+    [
      "",
      "",
      "",
@@ -2132,13 +2139,6 @@
      "",
      "",
      "CD Tor del Rey de Pilas - EEMM Villamanrique",
-     ""
-    ],
-    [
-     "",
-     "",
-     "",
-     "Espartinas CF - Camino Viejo CF",
      ""
     ]
    ]

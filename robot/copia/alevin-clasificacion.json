@@ -1,23 +1,23 @@
 [
  {
-  "equipo": "Real Betis Academy \"Fornals\"",
+  "equipo": "CD Tor del Rey de Pilas \"B\"",
   "pos": 1,
-  "pts": 21,
-  "pj": 7,
-  "pg": 7,
+  "pts": 24,
+  "pj": 8,
+  "pg": 8,
   "pe": 0,
   "pp": 0,
-  "dif": 35
+  "dif": 37
  },
  {
-  "equipo": "CD Tor del Rey de Pilas \"B\"",
+  "equipo": "Real Betis Academy \"Fornals\"",
   "pos": 2,
   "pts": 21,
   "pj": 7,
   "pg": 7,
   "pe": 0,
   "pp": 0,
-  "dif": 32
+  "dif": 35
  },
  {
   "equipo": "EDM Bormujos \"A\"",
@@ -33,11 +33,11 @@
   "equipo": "CD Isidro Reguera \"A\"",
   "pos": 4,
   "pts": 18,
-  "pj": 7,
+  "pj": 8,
   "pg": 6,
   "pe": 0,
-  "pp": 1,
-  "dif": 21
+  "pp": 2,
+  "dif": 19
  },
  {
   "equipo": "CD Casado Sport",
@@ -50,18 +50,8 @@
   "dif": 14
  },
  {
-  "equipo": "CDM Gerena",
-  "pos": 6,
-  "pts": 15,
-  "pj": 6,
-  "pg": 5,
-  "pe": 0,
-  "pp": 1,
-  "dif": 10
- },
- {
   "equipo": "Villanueva Deportiva",
-  "pos": 7,
+  "pos": 6,
   "pts": 15,
   "pj": 8,
   "pg": 4,
@@ -70,18 +60,48 @@
   "dif": 9
  },
  {
-  "equipo": "EF Rio Grande",
-  "pos": 8,
-  "pts": 12,
-  "pj": 6,
-  "pg": 4,
+  "equipo": "CDM Gerena",
+  "pos": 7,
+  "pts": 15,
+  "pj": 7,
+  "pg": 5,
   "pe": 0,
   "pp": 2,
-  "dif": 6
+  "dif": 9
+ },
+ {
+  "equipo": "EF Rio Grande",
+  "pos": 8,
+  "pts": 15,
+  "pj": 7,
+  "pg": 5,
+  "pe": 0,
+  "pp": 2,
+  "dif": 8
+ },
+ {
+  "equipo": "CD Atco. San Juan",
+  "pos": 9,
+  "pts": 13,
+  "pj": 7,
+  "pg": 4,
+  "pe": 1,
+  "pp": 2,
+  "dif": 4
+ },
+ {
+  "equipo": "Camino Viejo CF",
+  "pos": 10,
+  "pts": 12,
+  "pj": 8,
+  "pg": 4,
+  "pe": 0,
+  "pp": 4,
+  "dif": 5
  },
  {
   "equipo": "Espartinas CF",
-  "pos": 9,
+  "pos": 11,
   "pts": 11,
   "pj": 8,
   "pg": 3,
@@ -91,7 +111,7 @@
  },
  {
   "equipo": "Palomares CF",
-  "pos": 10,
+  "pos": 12,
   "pts": 10,
   "pj": 8,
   "pg": 3,
@@ -100,18 +120,8 @@
   "dif": 3
  },
  {
-  "equipo": "CD Atco. San Juan",
-  "pos": 11,
-  "pts": 10,
-  "pj": 6,
-  "pg": 3,
-  "pe": 1,
-  "pp": 2,
-  "dif": 2
- },
- {
   "equipo": "SD CEU Andalucía",
-  "pos": 12,
+  "pos": 13,
   "pts": 10,
   "pj": 8,
   "pg": 3,
@@ -120,24 +130,14 @@
   "dif": -5
  },
  {
-  "equipo": "Camino Viejo CF",
-  "pos": 13,
-  "pts": 9,
-  "pj": 7,
-  "pg": 3,
-  "pe": 0,
-  "pp": 4,
-  "dif": 4
- },
- {
   "equipo": "Atco. Olivarense",
   "pos": 14,
   "pts": 7,
-  "pj": 7,
+  "pj": 8,
   "pg": 2,
   "pe": 1,
-  "pp": 4,
-  "dif": -9
+  "pp": 5,
+  "dif": -11
  },
  {
   "equipo": "UD Loreto",
@@ -203,10 +203,10 @@
   "equipo": "CD Ricosport",
   "pos": 21,
   "pts": 0,
-  "pj": 6,
+  "pj": 7,
   "pg": 0,
   "pe": 0,
-  "pp": 6,
-  "dif": -25
+  "pp": 7,
+  "dif": -30
  }
 ]
