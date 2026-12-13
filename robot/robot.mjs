@@ -14,10 +14,9 @@ const LIGAS = [
     equipo: "alevin",
     url: "https://www.educationleague.es/?id_lan=1&id_geo=8&id_spo=1&id_com_gro0=439&sea=2026&id_rac=1&id_age=77&id_com_gro1=466&id_com_sea=1832&id_com_sta=2271&id_sec=335"
   },
-  {
-    equipo: "coti", fuente: "gesliga",
-    url: "https://gesliga.com/Calendario.aspx?Liga=511988"
-  },
+  // COTI FC (Liga Claret +35, gesliga): desactivado a petición del usuario; la liga dejó de publicar
+  // en gesliga tras la jornada 4. Para volver a leerla, quitar las barras de la línea siguiente.
+  // { equipo: "coti", fuente: "gesliga", url: "https://gesliga.com/Calendario.aspx?Liga=511988" },
 ];
 
 const PROJECT = process.env.FIREBASE_PROJECT_ID;
