@@ -3,31 +3,31 @@
   "equipo": "CD Tor del Rey de Pilas \"B\"",
   "pos": 1,
   "pts": 24,
-  "pj": 8,
+  "pj": 9,
   "pg": 8,
   "pe": 0,
+  "pp": 1,
+  "dif": 35
+ },
+ {
+  "equipo": "EDM Bormujos \"A\"",
+  "pos": 2,
+  "pts": 22,
+  "pj": 8,
+  "pg": 7,
+  "pe": 1,
   "pp": 0,
-  "dif": 37
+  "dif": 28
  },
  {
   "equipo": "Real Betis Academy \"Fornals\"",
-  "pos": 2,
+  "pos": 3,
   "pts": 21,
   "pj": 7,
   "pg": 7,
   "pe": 0,
   "pp": 0,
   "dif": 35
- },
- {
-  "equipo": "EDM Bormujos \"A\"",
-  "pos": 3,
-  "pts": 19,
-  "pj": 7,
-  "pg": 6,
-  "pe": 1,
-  "pp": 0,
-  "dif": 26
  },
  {
   "equipo": "CD Isidro Reguera \"A\"",
@@ -50,8 +50,18 @@
   "dif": 14
  },
  {
-  "equipo": "Villanueva Deportiva",
+  "equipo": "CD Atco. San Juan",
   "pos": 6,
+  "pts": 16,
+  "pj": 8,
+  "pg": 5,
+  "pe": 1,
+  "pp": 2,
+  "dif": 7
+ },
+ {
+  "equipo": "Villanueva Deportiva",
+  "pos": 7,
   "pts": 15,
   "pj": 8,
   "pg": 4,
@@ -61,7 +71,7 @@
  },
  {
   "equipo": "CDM Gerena",
-  "pos": 7,
+  "pos": 8,
   "pts": 15,
   "pj": 7,
   "pg": 5,
@@ -71,23 +81,13 @@
  },
  {
   "equipo": "EF Rio Grande",
-  "pos": 8,
+  "pos": 9,
   "pts": 15,
   "pj": 7,
   "pg": 5,
   "pe": 0,
   "pp": 2,
   "dif": 8
- },
- {
-  "equipo": "CD Atco. San Juan",
-  "pos": 9,
-  "pts": 13,
-  "pj": 7,
-  "pg": 4,
-  "pe": 1,
-  "pp": 2,
-  "dif": 4
  },
  {
   "equipo": "Camino Viejo CF",
@@ -123,11 +123,11 @@
   "equipo": "SD CEU Andalucía",
   "pos": 13,
   "pts": 10,
-  "pj": 8,
+  "pj": 9,
   "pg": 3,
   "pe": 1,
-  "pp": 4,
-  "dif": -5
+  "pp": 5,
+  "dif": -8
  },
  {
   "equipo": "Atco. Olivarense",
