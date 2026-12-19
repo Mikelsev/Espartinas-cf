@@ -2,12 +2,12 @@
  {
   "equipo": "CA Aznalcázar",
   "pos": 1,
-  "pts": 24,
-  "pj": 8,
-  "pg": 8,
+  "pts": 27,
+  "pj": 9,
+  "pg": 9,
   "pe": 0,
   "pp": 0,
-  "dif": 30
+  "dif": 35
  },
  {
   "equipo": "CD Tor del Rey de Pilas",
@@ -40,8 +40,18 @@
   "dif": 19
  },
  {
-  "equipo": "Espartinas CF",
+  "equipo": "La Moneda CF \"Compromiso\"",
   "pos": 5,
+  "pts": 18,
+  "pj": 9,
+  "pg": 6,
+  "pe": 0,
+  "pp": 3,
+  "dif": 12
+ },
+ {
+  "equipo": "Espartinas CF",
+  "pos": 6,
   "pts": 16,
   "pj": 9,
   "pg": 5,
@@ -51,23 +61,13 @@
  },
  {
   "equipo": "CF Comarca los Alcores \"A\"",
-  "pos": 6,
+  "pos": 7,
   "pts": 16,
   "pj": 9,
   "pg": 5,
   "pe": 1,
   "pp": 3,
   "dif": 10
- },
- {
-  "equipo": "La Moneda CF \"Compromiso\"",
-  "pos": 7,
-  "pts": 15,
-  "pj": 8,
-  "pg": 5,
-  "pe": 0,
-  "pp": 3,
-  "dif": 11
  },
  {
   "equipo": "Real Betis Academy \"Ceballos\"",
@@ -93,11 +93,11 @@
   "equipo": "Real Betis Academy \"Bernal\"",
   "pos": 10,
   "pts": 9,
-  "pj": 8,
+  "pj": 9,
   "pg": 3,
   "pe": 0,
-  "pp": 5,
-  "dif": -4
+  "pp": 6,
+  "dif": -5
  },
  {
   "equipo": "Camino Viejo CF",
@@ -110,17 +110,17 @@
   "dif": -21
  },
  {
-  "equipo": "CF Comarca los Alcores \"B\"",
+  "equipo": "EDM Bormujos",
   "pos": 12,
   "pts": 3,
-  "pj": 8,
+  "pj": 9,
   "pg": 1,
   "pe": 0,
-  "pp": 7,
-  "dif": -31
+  "pp": 8,
+  "dif": -36
  },
  {
-  "equipo": "EDM Bormujos",
+  "equipo": "CF Comarca los Alcores \"B\"",
   "pos": 13,
   "pts": 3,
   "pj": 9,
