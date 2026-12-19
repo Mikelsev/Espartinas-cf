@@ -12,46 +12,56 @@
  {
   "equipo": "CD Tor del Rey de Pilas",
   "pos": 2,
-  "pts": 21,
-  "pj": 8,
-  "pg": 7,
+  "pts": 24,
+  "pj": 9,
+  "pg": 8,
   "pe": 0,
   "pp": 1,
-  "dif": 27
+  "dif": 28
  },
  {
   "equipo": "AD Los Mares",
   "pos": 3,
+  "pts": 21,
+  "pj": 9,
+  "pg": 7,
+  "pe": 0,
+  "pp": 2,
+  "dif": 19
+ },
+ {
+  "equipo": "EMD Burguillos",
+  "pos": 4,
   "pts": 18,
   "pj": 8,
   "pg": 6,
   "pe": 0,
   "pp": 2,
-  "dif": 18
+  "dif": 19
+ },
+ {
+  "equipo": "Espartinas CF",
+  "pos": 5,
+  "pts": 16,
+  "pj": 9,
+  "pg": 5,
+  "pe": 1,
+  "pp": 3,
+  "dif": 11
  },
  {
   "equipo": "CF Comarca los Alcores \"A\"",
-  "pos": 4,
+  "pos": 6,
   "pts": 16,
-  "pj": 8,
+  "pj": 9,
   "pg": 5,
   "pe": 1,
-  "pp": 2,
-  "dif": 13
- },
- {
-  "equipo": "EMD Burguillos",
-  "pos": 5,
-  "pts": 15,
-  "pj": 7,
-  "pg": 5,
-  "pe": 0,
-  "pp": 2,
-  "dif": 16
+  "pp": 3,
+  "dif": 10
  },
  {
   "equipo": "La Moneda CF \"Compromiso\"",
-  "pos": 6,
+  "pos": 7,
   "pts": 15,
   "pj": 8,
   "pg": 5,
@@ -60,34 +70,24 @@
   "dif": 11
  },
  {
-  "equipo": "Espartinas CF",
-  "pos": 7,
-  "pts": 13,
-  "pj": 8,
-  "pg": 4,
-  "pe": 1,
-  "pp": 3,
-  "dif": 6
- },
- {
   "equipo": "Real Betis Academy \"Ceballos\"",
   "pos": 8,
   "pts": 12,
-  "pj": 8,
+  "pj": 9,
   "pg": 4,
   "pe": 0,
-  "pp": 4,
-  "dif": 3
+  "pp": 5,
+  "dif": 2
  },
  {
   "equipo": "EEMM Villamanrique",
   "pos": 9,
   "pts": 12,
-  "pj": 7,
+  "pj": 8,
   "pg": 4,
   "pe": 0,
-  "pp": 3,
-  "dif": 0
+  "pp": 4,
+  "dif": -1
  },
  {
   "equipo": "Real Betis Academy \"Bernal\"",
@@ -103,11 +103,11 @@
   "equipo": "Camino Viejo CF",
   "pos": 11,
   "pts": 6,
-  "pj": 8,
+  "pj": 9,
   "pg": 2,
   "pe": 0,
-  "pp": 6,
-  "dif": -16
+  "pp": 7,
+  "dif": -21
  },
  {
   "equipo": "CF Comarca los Alcores \"B\"",
@@ -120,23 +120,23 @@
   "dif": -31
  },
  {
-  "equipo": "CD Isidro Reguera",
+  "equipo": "EDM Bormujos",
   "pos": 13,
-  "pts": 0,
-  "pj": 8,
-  "pg": 0,
+  "pts": 3,
+  "pj": 9,
+  "pg": 1,
   "pe": 0,
   "pp": 8,
-  "dif": -34
+  "dif": -36
  },
  {
-  "equipo": "EDM Bormujos",
+  "equipo": "CD Isidro Reguera",
   "pos": 14,
   "pts": 0,
-  "pj": 8,
+  "pj": 9,
   "pg": 0,
   "pe": 0,
-  "pp": 8,
-  "dif": -39
+  "pp": 9,
+  "dif": -37
  }
 ]

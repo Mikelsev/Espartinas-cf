@@ -85,8 +85,11 @@
   "jornada": 9,
   "local": false,
   "rival": "UD Loreto",
-  "hora": "18:30",
-  "fecha": "2026-12-18"
+  "gf": 5,
+  "gc": 0,
+  "fecha": "2026-12-18",
+  "fechaAprox": true,
+  "estado": "Finalizado"
  },
  {
   "jornada": 10,

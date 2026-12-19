@@ -50,8 +50,28 @@
   "dif": 14
  },
  {
-  "equipo": "CD Atco. San Juan",
+  "equipo": "EF Rio Grande",
   "pos": 6,
+  "pts": 18,
+  "pj": 8,
+  "pg": 6,
+  "pe": 0,
+  "pp": 2,
+  "dif": 11
+ },
+ {
+  "equipo": "CDM Gerena",
+  "pos": 7,
+  "pts": 18,
+  "pj": 8,
+  "pg": 6,
+  "pe": 0,
+  "pp": 2,
+  "dif": 10
+ },
+ {
+  "equipo": "CD Atco. San Juan",
+  "pos": 8,
   "pts": 16,
   "pj": 8,
   "pg": 5,
@@ -61,53 +81,33 @@
  },
  {
   "equipo": "Villanueva Deportiva",
-  "pos": 7,
-  "pts": 15,
-  "pj": 8,
-  "pg": 4,
-  "pe": 3,
-  "pp": 1,
-  "dif": 9
- },
- {
-  "equipo": "CDM Gerena",
-  "pos": 8,
-  "pts": 15,
-  "pj": 7,
-  "pg": 5,
-  "pe": 0,
-  "pp": 2,
-  "dif": 9
- },
- {
-  "equipo": "EF Rio Grande",
   "pos": 9,
   "pts": 15,
-  "pj": 7,
-  "pg": 5,
-  "pe": 0,
+  "pj": 9,
+  "pg": 4,
+  "pe": 3,
   "pp": 2,
   "dif": 8
  },
  {
-  "equipo": "Camino Viejo CF",
+  "equipo": "Espartinas CF",
   "pos": 10,
+  "pts": 14,
+  "pj": 9,
+  "pg": 4,
+  "pe": 2,
+  "pp": 3,
+  "dif": -3
+ },
+ {
+  "equipo": "Camino Viejo CF",
+  "pos": 11,
   "pts": 12,
   "pj": 8,
   "pg": 4,
   "pe": 0,
   "pp": 4,
   "dif": 5
- },
- {
-  "equipo": "Espartinas CF",
-  "pos": 11,
-  "pts": 11,
-  "pj": 8,
-  "pg": 3,
-  "pe": 2,
-  "pp": 3,
-  "dif": -8
  },
  {
   "equipo": "Palomares CF",
@@ -130,54 +130,54 @@
   "dif": -8
  },
  {
-  "equipo": "Atco. Olivarense",
+  "equipo": "CD Almensilla",
   "pos": 14,
-  "pts": 7,
-  "pj": 8,
-  "pg": 2,
-  "pe": 1,
-  "pp": 5,
-  "dif": -11
- },
- {
-  "equipo": "UD Loreto",
-  "pos": 15,
-  "pts": 6,
-  "pj": 8,
-  "pg": 2,
+  "pts": 9,
+  "pj": 9,
+  "pg": 3,
   "pe": 0,
   "pp": 6,
-  "dif": -17
+  "dif": -18
  },
  {
-  "equipo": "CD Almensilla",
+  "equipo": "Atco. Olivarense",
+  "pos": 15,
+  "pts": 7,
+  "pj": 9,
+  "pg": 2,
+  "pe": 1,
+  "pp": 6,
+  "dif": -14
+ },
+ {
+  "equipo": "EF Ayto. Gines",
   "pos": 16,
   "pts": 6,
   "pj": 8,
   "pg": 2,
   "pe": 0,
   "pp": 6,
-  "dif": -20
+  "dif": -13
+ },
+ {
+  "equipo": "UD Loreto",
+  "pos": 17,
+  "pts": 6,
+  "pj": 9,
+  "pg": 2,
+  "pe": 0,
+  "pp": 7,
+  "dif": -22
  },
  {
   "equipo": "Umbrete CF",
-  "pos": 17,
+  "pos": 18,
   "pts": 6,
-  "pj": 8,
+  "pj": 9,
   "pg": 2,
   "pe": 0,
-  "pp": 6,
-  "dif": -24
- },
- {
-  "equipo": "EF Ayto. Gines",
-  "pos": 18,
-  "pts": 3,
-  "pj": 7,
-  "pg": 1,
-  "pe": 0,
-  "pp": 6,
-  "dif": -14
+  "pp": 7,
+  "dif": -26
  },
  {
   "equipo": "Benacazón CF",
@@ -193,11 +193,11 @@
   "equipo": "CD Tor del Rey de Pilas \"A\"",
   "pos": 20,
   "pts": 3,
-  "pj": 8,
+  "pj": 9,
   "pg": 1,
   "pe": 0,
-  "pp": 7,
-  "dif": -22
+  "pp": 8,
+  "dif": -23
  },
  {
   "equipo": "CD Ricosport",
