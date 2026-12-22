@@ -32,10 +32,10 @@
  {
   "equipo": "EMD Burguillos",
   "pos": 4,
-  "pts": 18,
-  "pj": 8,
+  "pts": 19,
+  "pj": 9,
   "pg": 6,
-  "pe": 0,
+  "pe": 1,
   "pp": 2,
   "dif": 19
  },
@@ -70,24 +70,24 @@
   "dif": 10
  },
  {
-  "equipo": "Real Betis Academy \"Ceballos\"",
+  "equipo": "EEMM Villamanrique",
   "pos": 8,
+  "pts": 13,
+  "pj": 9,
+  "pg": 4,
+  "pe": 1,
+  "pp": 4,
+  "dif": -1
+ },
+ {
+  "equipo": "Real Betis Academy \"Ceballos\"",
+  "pos": 9,
   "pts": 12,
   "pj": 9,
   "pg": 4,
   "pe": 0,
   "pp": 5,
   "dif": 2
- },
- {
-  "equipo": "EEMM Villamanrique",
-  "pos": 9,
-  "pts": 12,
-  "pj": 8,
-  "pg": 4,
-  "pe": 0,
-  "pp": 4,
-  "dif": -1
  },
  {
   "equipo": "Real Betis Academy \"Bernal\"",

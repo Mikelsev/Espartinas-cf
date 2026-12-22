@@ -43,11 +43,11 @@
   "equipo": "CD Casado Sport",
   "pos": 5,
   "pts": 21,
-  "pj": 8,
+  "pj": 9,
   "pg": 7,
   "pe": 0,
-  "pp": 1,
-  "dif": 18
+  "pp": 2,
+  "dif": 17
  },
  {
   "equipo": "EF Rio Grande",
@@ -70,24 +70,24 @@
   "dif": 10
  },
  {
-  "equipo": "CD Atco. San Juan",
+  "equipo": "Villanueva Deportiva",
   "pos": 8,
+  "pts": 18,
+  "pj": 10,
+  "pg": 5,
+  "pe": 3,
+  "pp": 2,
+  "dif": 9
+ },
+ {
+  "equipo": "CD Atco. San Juan",
+  "pos": 9,
   "pts": 16,
   "pj": 8,
   "pg": 5,
   "pe": 1,
   "pp": 2,
   "dif": 7
- },
- {
-  "equipo": "Villanueva Deportiva",
-  "pos": 9,
-  "pts": 15,
-  "pj": 9,
-  "pg": 4,
-  "pe": 3,
-  "pp": 2,
-  "dif": 8
  },
  {
   "equipo": "Espartinas CF",
