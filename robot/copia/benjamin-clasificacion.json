@@ -102,15 +102,15 @@
  {
   "equipo": "Camino Viejo CF",
   "pos": 11,
-  "pts": 6,
-  "pj": 9,
-  "pg": 2,
+  "pts": 9,
+  "pj": 10,
+  "pg": 3,
   "pe": 0,
   "pp": 7,
-  "dif": -21
+  "dif": -20
  },
  {
-  "equipo": "EDM Bormujos",
+  "equipo": "CF Comarca los Alcores \"B\"",
   "pos": 12,
   "pts": 3,
   "pj": 9,
@@ -120,14 +120,14 @@
   "dif": -36
  },
  {
-  "equipo": "CF Comarca los Alcores \"B\"",
+  "equipo": "EDM Bormujos",
   "pos": 13,
   "pts": 3,
-  "pj": 9,
+  "pj": 10,
   "pg": 1,
   "pe": 0,
-  "pp": 8,
-  "dif": -36
+  "pp": 9,
+  "dif": -37
  },
  {
   "equipo": "CD Isidro Reguera",
