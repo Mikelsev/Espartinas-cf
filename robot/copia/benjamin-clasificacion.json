@@ -20,22 +20,22 @@
   "dif": 28
  },
  {
-  "equipo": "AD Los Mares",
+  "equipo": "EMD Burguillos",
   "pos": 3,
+  "pts": 22,
+  "pj": 10,
+  "pg": 7,
+  "pe": 1,
+  "pp": 2,
+  "dif": 20
+ },
+ {
+  "equipo": "AD Los Mares",
+  "pos": 4,
   "pts": 21,
   "pj": 9,
   "pg": 7,
   "pe": 0,
-  "pp": 2,
-  "dif": 19
- },
- {
-  "equipo": "EMD Burguillos",
-  "pos": 4,
-  "pts": 19,
-  "pj": 9,
-  "pg": 6,
-  "pe": 1,
   "pp": 2,
   "dif": 19
  },
@@ -83,11 +83,11 @@
   "equipo": "Real Betis Academy \"Ceballos\"",
   "pos": 9,
   "pts": 12,
-  "pj": 9,
+  "pj": 10,
   "pg": 4,
   "pe": 0,
-  "pp": 5,
-  "dif": 2
+  "pp": 6,
+  "dif": 1
  },
  {
   "equipo": "Real Betis Academy \"Bernal\"",
